@@ -1,34 +1,34 @@
 {
   "LEBL": {
     "aggregated_metrics": {
-      "rows": 21552,
-      "new_rows": 210,
+      "rows": 21762,
+      "new_rows": 90,
       "covered_from": 1771200000,
-      "covered_until": 1796634417,
-      "fetched_at": "2026-12-07T09:06:58+00:00"
+      "covered_until": 1797240777,
+      "fetched_at": "2026-12-14T09:32:58+00:00"
     },
     "rain_events": {
-      "rows": 295,
-      "new_rows": 7,
+      "rows": 302,
+      "new_rows": 3,
       "covered_from": 1771200000,
-      "covered_until": 1796634417,
-      "fetched_at": "2026-12-07T09:06:58+00:00"
+      "covered_until": 1797240777,
+      "fetched_at": "2026-12-14T09:32:58+00:00"
     }
   },
   "RKSS": {
     "aggregated_metrics": {
-      "rows": 21552,
-      "new_rows": 210,
+      "rows": 21762,
+      "new_rows": 90,
       "covered_from": 1771200000,
-      "covered_until": 1796634418,
-      "fetched_at": "2026-12-07T09:06:59+00:00"
+      "covered_until": 1797240778,
+      "fetched_at": "2026-12-14T09:32:58+00:00"
     },
     "rain_events": {
-      "rows": 295,
-      "new_rows": 7,
+      "rows": 302,
+      "new_rows": 3,
       "covered_from": 1771200000,
-      "covered_until": 1796634418,
-      "fetched_at": "2026-12-07T09:06:59+00:00"
+      "covered_until": 1797240778,
+      "fetched_at": "2026-12-14T09:32:58+00:00"
     }
   }
 }
